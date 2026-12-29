@@ -16,7 +16,7 @@ pytest==6.2.5
 regex==2020.11.13
 scipy==1.10.1
 setuptools-scm==6.3.2
-tqdm==4.62.3
+tqdm==4.66.3
 xlrd==2.0.1
 xls2xlsx==0.1.5
 XlsxWriter==3.0.2
